@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Магазин DUNK — кроссовки, футболки, носки</title>
+<meta name="description" content="Каталог DUNK: кроссовки, футболки, худи, носки, кепки и сеты. Свой бренд, созданный с нуля.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="nav__logo" href="index.html">DUNK<span class="nav__dot">.</span></a>
+  <nav class="nav__links">
+    <a href="index.html">Главная</a>
+    <a href="shop.html">Магазин</a>
+    <a href="about.html">О бренде</a>
+    <a href="lookbook.html">Лукбук</a>
+    <a href="info.html">Инфо</a>
+    <a href="contacts.html">Контакты</a>
+  </nav>
+  <button class="nav__burger" type="button" aria-label="Меню">☰</button>
+  <a class="nav__cta" href="contacts.html">Предзаказ</a>
+</header>
+
+<main class="page">
+  <!-- page head -->
+  <section class="section" style="padding-top:150px">
+    <div class="wrap">
+      <p class="kicker kicker--accent">Магазин · Наши вещи</p>
+      <h2 class="section__title">Линейка DUNK.<br>Всё своё.</h2>
+      <p class="section__lead">От кроссовок до носков — каждый предмет разработан под бренд и носит имя DUNK. Это не чужие товары, а собственная коллекция.</p>
+
+      <div class="filters">
+        <button class="chip active" data-filter="all" type="button">Все</button>
+        <button class="chip" data-filter="sneakers" type="button">Кроссовки</button>
+        <button class="chip" data-filter="tees" type="button">Футболки</button>
+        <button class="chip" data-filter="hoodie" type="button">Худи</button>
+        <button class="chip" data-filter="socks" type="button">Носки</button>
+        <button class="chip" data-filter="acc" type="button">Аксессуары</button>
+      </div>
+
+      <div class="shop">
+        <article class="prod" data-cat="sneakers">
+          <div class="prod__img"><img src="images/sneaker1.jpg" alt="Кроссовки Dunk Low"><span class="prod__badge">Хит</span></div>
+          <div class="prod__body">
+            <p class="prod__cat">Кроссовки</p>
+            <h3>Dunk Low</h3>
+            <p class="prod__desc">Низкий силуэт, плотная подошва, лаконичный логотип.</p>
+            <div class="prod__row"><span class="prod__price">4 990 ₽</span><button class="prod__btn" type="button">В корзину</button></div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="sneakers">
+          <div class="prod__img"><img src="images/sneaker2.jpg" alt="Кроссовки Dunk High"><span class="prod__badge prod__badge--new">New</span></div>
+          <div class="prod__body">
+            <p class="prod__cat">Кроссовки</p>
+            <h3>Dunk High</h3>
+            <p class="prod__desc">Высокий крой, кожа, чистый белый — база на каждый день.</p>
+            <div class="prod__row"><span class="prod__price">5 490 ₽</span><button class="prod__btn" type="button">В корзину</button></div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="sneakers">
+          <div class="prod__img"><img src="images/hero.jpg" alt="Кроссовки Dunk Blackout"></div>
+          <div class="prod__body">
+            <p class="prod__cat">Кроссовки</p>
+            <h3>Dunk Blackout</h3>
+            <p class="prod__desc">Полностью чёрные — универсально под любой образ.</p>
+            <div class="prod__row"><span class="prod__price">5 990 ₽</span><button class="prod__btn" type="button">В корзину</button></div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="tees">
+          <div class="prod__img"><img src="images/tee.jpg" alt="Футболка DUNK"></div>
+          <div class="prod__body">
+            <p class="prod__cat">Футболки</p>
+            <h3>Oversize Logo</h3>
+            <p class="prod__desc">Плотный хлопок, свободный крой, принт DUNK.</p>
+            <div class="prod__row"><span class="prod__price">1 290 ₽</span><button class="prod__btn" type="button">В корзину</button></div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="hoodie">
+          <div class="prod__img"><img src="images/hoodie.jpg" alt="Худи DUNK"></div>
+          <div class="prod__body">
+            <p class="prod__cat">Худи</p>
+            <h3>Hoodie DUNK</h3>
+            <p class="prod__desc">Мягкий флис, капюшон, не снимается целый сезон.</p>
+            <div class="prod__row"><span class="prod__price">2 990 ₽</span><button class="prod__btn" type="button">В корзину</button></div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="socks">
+          <div class="prod__img"><img src="images/socks.jpg" alt="Носки DUNK, три пары"></div>
+          <div class="prod__body">
+            <p class="prod__cat">Носки</p>
+            <h3>3 пары</h3>
+            <p class="prod__desc">Плотные, с логотипом, в трёх расцветках.</p>
+            <div class="prod__row"><span class="prod__price">690 ₽</span><button class="prod__btn" type="button">В корзину</button></div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="acc">
+          <div class="prod__img"><img src="images/cap.jpg" alt="Кепка DUNK"></div>
+          <div class="prod__body">
+            <p class="prod__cat">Аксессуары</p>
+            <h3>Snapback</h3>
+            <p class="prod__desc">Классическая кепка с регулируемой застёжкой.</p>
+            <div class="prod__row"><span class="prod__price">1 190 ₽</span><button class="prod__btn" type="button">В корзину</button></div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="acc">
+          <div class="prod__img"><img src="images/lifestyle.jpg" alt="Сет кроссовки и носки"><span class="prod__badge prod__badge--new">Сет</span></div>
+          <div class="prod__body">
+            <p class="prod__cat">Сеты</p>
+            <h3>Sneakers + Socks</h3>
+            <p class="prod__desc">Готовый комплект: кроссовки плюс три пары носков.</p>
+            <div class="prod__row"><span class="prod__price">6 490 ₽</span><button class="prod__btn" type="button">В корзину</button></div>
+          </div>
+        </article>
+
+        <article class="prod" data-cat="sneakers">
+          <div class="prod__img"><img src="images/grafiti-sneaker.jpg" alt="Кроссовки Dunk Graffiti"><span class="prod__badge prod__badge--new">Custom</span></div>
+          <div class="prod__body">
+            <p class="prod__cat">Кроссовки</p>
+            <h3>Dunk Graffiti</h3>
+            <p class="prod__desc">Ручная роспись — каждая пара уникальная.</p>
+            <div class="prod__row"><span class="prod__price">6 490 ₽</span><button class="prod__btn" type="button">В корзину</button></div>
+          </div>
+        </article>
+      </div>
+
+      <p class="shop__note">* цены ориентировочные — это концепт собственного бренда, а не действующий интернет-магазин. Размеры — на странице <a href="info.html" style="color:var(--accent2)">Инфо</a>.</p>
+    </div>
+  </section>
+
+  <!-- reviews -->
+  <section class="section section--dark">
+    <div class="wrap">
+      <p class="kicker kicker--accent">Отзывы</p>
+      <h2 class="section__title">Что говорят</h2>
+      <div class="reviews">
+        <article class="review">
+          <div class="review__stars">★★★★★</div>
+          <p>Кроссовки сели идеально, выглядят дороже своей цены. Ношу каждый день — не натирают.</p>
+          <div class="review__who"><div class="review__ava">М</div><div><b>Максим</b><span>Купил Dunk Low</span></div></div>
+        </article>
+        <article class="review">
+          <div class="review__stars">★★★★★</div>
+          <p>Футболка плотная, принт не трескается после стирок. Уже заказал худи в комплект.</p>
+          <div class="review__who"><div class="review__ava">А</div><div><b>Алина</b><span>Купила Oversize Logo</span></div></div>
+        </article>
+        <article class="review">
+          <div class="review__stars">★★★★☆</div>
+          <p>Носки супер — плотные и не сползают. Хотелось бы ещё больше расцветок.</p>
+          <div class="review__who"><div class="review__ava">Д</div><div><b>Денис</b><span>Купил 3 пары носков</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- cta -->
+  <section class="cta">
+    <div class="cta__content">
+      <p class="kicker">Не нашёл свой размер?</p>
+      <h2 class="cta__title">Смотри лукбук.</h2>
+      <p class="cta__sub">Как носить DUNK в жизни — смотри подборку образов.</p>
+      <div class="cta__actions">
+        <a class="btn btn--lime" href="lookbook.html">Лукбук</a>
+        <a class="btn btn--ghost" href="contacts.html">Предзаказ</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <a class="nav__logo" href="index.html">DUNK<span class="nav__dot">.</span></a>
+      <p>Школьный проект «Как создать бренд с нуля без денег».<br>DUNK — концепция собственного бренда одежды и обуви.</p>
+    </div>
+    <nav class="footer__links">
+      <a href="index.html">Главная</a>
+      <a href="shop.html">Магазин</a>
+      <a href="about.html">О бренде</a>
+      <a href="lookbook.html">Лукбук</a>
+      <a href="info.html">Доставка</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="footer__sources">
+      <span>Фото: Wikimedia Commons (свободные лицензии)</span>
+      <span>Шрифты: Google Fonts</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

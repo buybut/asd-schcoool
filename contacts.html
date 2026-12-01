@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Контакты DUNK — предзаказ и соцсети</title>
+<meta name="description" content="Связаться с DUNK: форма предзаказа, соцсети ВКонтакте и Telegram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,700;1,500;1,600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="nav" id="top">
+  <a class="nav__logo" href="index.html">DUNK<span class="nav__dot">.</span></a>
+  <nav class="nav__links">
+    <a href="index.html">Главная</a>
+    <a href="shop.html">Магазин</a>
+    <a href="about.html">О бренде</a>
+    <a href="lookbook.html">Лукбук</a>
+    <a href="info.html">Инфо</a>
+    <a href="contacts.html">Контакты</a>
+  </nav>
+  <button class="nav__burger" type="button" aria-label="Меню">☰</button>
+  <a class="nav__cta" href="shop.html">В магазин</a>
+</header>
+
+<main class="page">
+  <section class="section" style="padding-top:150px">
+    <div class="wrap">
+      <p class="kicker kicker--accent">Контакты</p>
+      <h2 class="section__title">Предзаказ и связь</h2>
+      <p class="section__lead">Заполни форму — ответим и подберём размер. Или пиши напрямую в соцсети.</p>
+
+      <div class="contact-grid">
+        <!-- form -->
+        <form class="form" id="order-form">
+          <div class="form__row">
+            <div>
+              <label for="name">Имя</label>
+              <input id="name" name="name" type="text" placeholder="Как к тебе обращаться" required>
+            </div>
+            <div>
+              <label for="phone">Телефон / Telegram</label>
+              <input id="phone" name="phone" type="text" placeholder="+7 900 000-00-00" required>
+            </div>
+          </div>
+          <div class="form__row">
+            <div>
+              <label for="product">Что интересует</label>
+              <select id="product" name="product">
+                <option>Dunk Low</option>
+                <option>Dunk High</option>
+                <option>Dunk Blackout</option>
+                <option>Футболка Oversize Logo</option>
+                <option>Худи DUNK</option>
+                <option>Носки (3 пары)</option>
+                <option>Кепка Snapback</option>
+                <option>Сет Sneakers + Socks</option>
+              </select>
+            </div>
+            <div>
+              <label for="size">Размер</label>
+              <select id="size" name="size">
+                <option>XS / 38</option>
+                <option>S / 39–40</option>
+                <option>M / 41–42</option>
+                <option>L / 43–44</option>
+                <option>XL / 45</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label for="msg">Комментарий</label>
+            <textarea id="msg" name="msg" placeholder="Например: интересует чёрная пара, нужен 42 размер"></textarea>
+          </div>
+          <button class="btn btn--accent" type="submit">Отправить заявку</button>
+          <p class="form__ok">Готово! Заявка принята (это демо — мы свяжемся с тобой в соцсетях).</p>
+          <p class="form__note">* форма демонстрационная, данные никуда не отправляются.</p>
+        </form>
+
+        <!-- socials -->
+        <div>
+          <div class="socials">
+            <a class="social" href="#" onclick="return false">
+              <span class="social__ic">VK</span>
+              <div><b>ВКонтакте</b><span>@dunk_brand</span></div>
+            </a>
+            <a class="social" href="#" onclick="return false">
+              <span class="social__ic">TG</span>
+              <div><b>Telegram</b><span>@dunk_brand</span></div>
+            </a>
+            <a class="social" href="#" onclick="return false">
+              <span class="social__ic">✉</span>
+              <div><b>Почта</b><span>hello@dunk.brand</span></div>
+            </a>
+            <a class="social" href="#" onclick="return false">
+              <span class="social__ic">WA</span>
+              <div><b>WhatsApp</b><span>+7 900 000-00-00</span></div>
+            </a>
+          </div>
+          <p class="shop__note" style="margin-top:22px">Работаем ежедневно с 10:00 до 22:00.<br>Отвечаем в течение пары часов.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="cta__content">
+      <p class="kicker">Пока думаешь</p>
+      <h2 class="cta__title">Вещи ждут.</h2>
+      <p class="cta__sub">Свои кроссовки, футболки и носки — уже в магазине.</p>
+      <div class="cta__actions">
+        <a class="btn btn--accent" href="shop.html">В магазин</a>
+        <a class="btn btn--ghost" href="lookbook.html">Лукбук</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <a class="nav__logo" href="index.html">DUNK<span class="nav__dot">.</span></a>
+      <p>Школьный проект «Как создать бренд с нуля без денег».<br>DUNK — концепция собственного бренда одежды и обуви.</p>
+    </div>
+    <nav class="footer__links">
+      <a href="index.html">Главная</a>
+      <a href="shop.html">Магазин</a>
+      <a href="about.html">О бренде</a>
+      <a href="lookbook.html">Лукбук</a>
+      <a href="info.html">Доставка</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="footer__sources">
+      <span>Фото: Wikimedia Commons (свободные лицензии)</span>
+      <span>Шрифты: Google Fonts</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
